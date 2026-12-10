@@ -24,23 +24,14 @@ export default async function Home() {
 
   return (
     <main className="min-h-screen bg-stone-50 text-stone-900">
-      <header className="border-b border-stone-200 bg-white">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 sm:px-8">
-          <a href="#products" className="text-lg font-bold tracking-tight">
-            Goods<span className="text-emerald-700">.</span>
-          </a>
-          <p className="text-sm font-medium text-stone-500">Product catalog</p>
-        </div>
-      </header>
-
       <section id="products" className="mx-auto max-w-7xl px-5 py-10 sm:px-8 sm:py-14">
         <div className="mb-8 flex flex-col gap-3 border-b border-stone-200 pb-6 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <p className="mb-2 text-xs font-bold uppercase tracking-[0.18em] text-emerald-800">
-              The collection
+              Thoughtful finds for everyday India
             </p>
             <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">
-              All products
+              Shop the collection
             </h1>
           </div>
           <p className="text-sm text-stone-500">
